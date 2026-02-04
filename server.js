@@ -1,5 +1,7 @@
+import 'dotenv/config';
 import app from './src/app.js';
 
-app.listen(3000, () => {
-    console.log('User management server is running on port 3000');
+const Port = process.env.PORT || 3000;
+app.listen(Port, () => {
+    console.log(`User management server is running on port ${Port}`);
 });
